@@ -1,4 +1,4 @@
-This project is hands-on learning of the React framework in 48 hours.
+This project is hands-on learning of the React framework in 40 hours.
 -A work through of React lifecycles, mount/re-rendering/de-mount.
 -MVVM
 -Keyboard event
