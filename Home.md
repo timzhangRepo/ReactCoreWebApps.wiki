@@ -10,5 +10,5 @@ This project is hands-on learning of the React framework in 48 hours.
 -Binding
 
 For best learning results, I built a To-Do list and a food ordering (Yum😛）system in this Repo.
-Total time spent is ~48 hours plus reading react to official documents. The project is completed on Dec.15.2020. 
+Total time spent is ~48 hours plus reading React's official documents. The project is completed on Dec.15.2020. 
 **All future push is for deeper dive in React, and not covered in main topics.
